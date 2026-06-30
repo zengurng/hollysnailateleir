@@ -1,0 +1,690 @@
+/* ===========================
+   HOLLY'S NAIL ATELIER
+   STYLE.CSS — PART 1
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+background: linear-gradient(
+135deg,
+#FFFDFC 0%,
+#FFF5F8 30%,
+#FFEAF1 65%,
+#FFE3EC 100%
+);
+
+    color:#444;
+
+    overflow-x:hidden;
+
+}
+/* ---------- Navigation ---------- */
+
+nav{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+padding:20px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:rgba(255,255,255,.75);
+
+backdrop-filter:blur(15px);
+
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+
+z-index:999;
+
+}
+
+.logo{
+
+font-family:"Great Vibes",cursive;
+
+font-size:44px;
+
+color:#e96d97;
+
+}
+
+nav ul{
+
+display:flex;
+
+gap:40px;
+
+list-style:none;
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:#555;
+
+font-weight:500;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#E96D97;
+
+}
+
+.order-button{
+
+background:#E96D97;
+
+padding:14px 28px;
+
+border-radius:40px;
+
+color:white;
+
+font-weight:600;
+
+box-shadow:0 12px 25px rgba(233,109,151,.25);
+
+transition:.3s;
+
+}
+
+.order-button:hover{
+
+transform:translateY(-4px);
+
+}
+
+/* ---------- Hero ---------- */
+
+.hero{
+
+padding-top:140px;
+
+padding-left:8%;
+
+padding-right:8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+gap:60px;
+
+min-height:100vh;
+
+}
+
+.hero-left{
+
+flex:1;
+
+}
+
+.hero-left h1{
+
+font-size:72px;
+
+font-family:"Great Vibes",cursive;
+
+color:#E96D97;
+
+}
+
+.hero-left h2{
+
+font-size:70px;
+
+font-family:"Playfair Display",serif;
+
+margin-top:-10px;
+
+color:#333;
+
+}
+
+.hero-left p{
+
+margin-top:25px;
+
+line-height:1.9;
+
+font-size:18px;
+
+max-width:560px;
+
+}
+
+.hero-buttons{
+
+margin-top:40px;
+
+display:flex;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.pink-btn{
+
+display:inline-block;
+
+padding:16px 34px;
+
+background:#E96D97;
+
+color:white;
+
+border-radius:40px;
+
+text-decoration:none;
+
+font-weight:600;
+
+transition:.3s;
+
+box-shadow:0 12px 20px rgba(233,109,151,.25);
+
+}
+
+.pink-btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+.outline-btn{
+
+display:inline-block;
+
+padding:16px 34px;
+
+border:2px solid #E96D97;
+
+border-radius:40px;
+
+text-decoration:none;
+
+color:#E96D97;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+.outline-btn:hover{
+
+background:#E96D97;
+
+color:white;
+
+}
+
+/* ---------- Right Card ---------- */
+
+.hero-right{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+
+}
+
+.paper-card{
+
+background:white;
+
+width:550px;
+
+padding:45px;
+
+border-radius:25px;
+
+box-shadow:0 20px 40px rgba(0,0,0,.08);
+
+position:relative;
+
+transform:rotate(2deg);
+
+}
+
+.paper-card::before{
+
+content:"";
+
+position:absolute;
+
+top:-15px;
+
+left:50%;
+
+transform:translateX(-50%) rotate(-5deg);
+
+width:120px;
+
+height:28px;
+
+background:#FFD7E8;
+
+border-radius:8px;
+
+}
+
+.paper-card h3{
+
+font-size:15px;
+
+color:#999;
+
+font-weight:400;
+
+}
+
+.paper-card h2{
+
+font-family:"Playfair Display",serif;
+
+margin:12px 0;
+
+color:#E96D97;
+
+}
+
+.paper-card p{
+
+line-height:1.8;
+
+font-size:15px;
+
+}
+
+.paper-card img{
+
+margin-top:25px;
+
+width:100%;
+
+border-radius:20px;
+
+object-fit:cover;
+
+}
+
+.price{
+
+margin-top:20px;
+
+font-size:28px;
+
+font-weight:700;
+
+color:#E96D97;
+
+}
+
+/* ---------- Sections ---------- */
+
+section{
+
+padding:90px 8%;
+
+}
+
+.section-title{
+
+font-size:46px;
+
+font-family:"Playfair Display",serif;
+
+color:#E96D97;
+
+margin-bottom:35px;
+
+text-align:center;
+
+}/* ===========================
+   STYLE.CSS — PART 2
+=========================== */
+
+/* About */
+
+#about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    font-size:18px;
+    line-height:2;
+    color:#555;
+}
+
+/* Gallery */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.gallery img{
+
+    width:100%;
+    height:320px;
+    object-fit:cover;
+
+    background:white;
+
+    padding:12px;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.gallery img:hover{
+
+    transform:rotate(-2deg) scale(1.03);
+
+    box-shadow:0 20px 40px rgba(233,109,151,.25);
+
+}
+
+/* Contact */
+
+.contact-box{
+
+    max-width:650px;
+
+    margin:auto;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:50px;
+
+    text-align:center;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.08);
+
+}
+
+.contact-box p{
+
+    font-size:18px;
+
+    margin:18px 0;
+
+}
+
+.contact-box .pink-btn{
+
+    margin-top:25px;
+
+}
+
+/* Footer */
+
+footer{
+
+    margin-top:80px;
+
+    background:#ffd8e8;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+footer h2{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:52px;
+
+    color:#e96d97;
+
+}
+
+footer p{
+
+    margin-top:15px;
+
+    color:#555;
+
+}
+
+/* Floating Background */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+top:-200px;
+
+left:-200px;
+
+width:500px;
+
+height:500px;
+
+background:radial-gradient(circle,#ffd7e8 0%,transparent 70%);
+
+opacity:.5;
+
+z-index:-2;
+
+}
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+right:-200px;
+
+bottom:-200px;
+
+width:500px;
+
+height:500px;
+
+background:radial-gradient(circle,#ffe8f2 0%,transparent 70%);
+
+opacity:.6;
+
+z-index:-2;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#e96d97;
+
+border-radius:50px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#fff5fa;
+
+}
+
+/* Mobile */
+
+@media (max-width:900px){
+
+nav{
+
+padding:18px 6%;
+
+flex-wrap:wrap;
+
+gap:15px;
+
+}
+
+nav ul{
+
+gap:18px;
+
+font-size:14px;
+
+}
+
+.logo{
+
+font-size:34px;
+
+}
+
+.hero{
+
+flex-direction:column;
+
+text-align:center;
+
+padding-top:160px;
+
+}
+
+.hero-left h1{
+
+font-size:58px;
+
+}
+
+.hero-left h2{
+
+font-size:48px;
+
+}
+
+.hero-left p{
+
+margin:auto;
+
+margin-top:20px;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+.paper-card{
+
+width:100%;
+
+max-width:430px;
+
+transform:none;
+
+}
+
+.section-title{
+
+font-size:36px;
+
+}
+
+.contact-box{
+
+padding:35px 25px;
+
+}
+
+}
+
+@media (max-width:600px){
+
+nav ul{
+
+display:none;
+
+}
+
+.order-button{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.hero-left h1{
+
+font-size:48px;
+
+}
+
+.hero-left h2{
+
+font-size:38px;
+
+}
+
+.hero-left p{
+
+font-size:16px;
+
+}
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+}
